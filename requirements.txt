@@ -1,0 +1,6 @@
+streamlit
+fastembed
+groq
+pypdf
+rank-bm25
+numpy
